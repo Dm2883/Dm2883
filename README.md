@@ -722,19 +722,3 @@ I'm interested in AI, Machine Learning, software development and collaborating o
 </div>
 
 
-<h2 align="center">🐍 My GitHub Contribution Snake</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dm2883/Dm2883/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
-
-
-<h2 align="center">🚦 AI SMART TRAFFIC NAVIGATION</h2>
-
-<p align="center">
-  <img
-    src="./Cyberpunk%20AI%20Traffic%20Control%20Loop.gif"
-    width="750"
-    alt="AI Smart Traffic Animation"
-  />
-</p>
