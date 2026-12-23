@@ -720,3 +720,10 @@ I'm interested in AI, Machine Learning, software development and collaborating o
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,40:1565C0,100:020617&height=150&section=footer" width="100%" alt="Blue gradient footer wave"/>
 
 </div>
+
+
+<h2 align="center">🐍 My GitHub Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Dm2883/Dm2883/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
